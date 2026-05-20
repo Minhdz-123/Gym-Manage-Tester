@@ -1,0 +1,49 @@
+# ==========================================
+# CẤU HÌNH CHO THƯ MỤC GỐC GYM (FRONTEND & TESTING)
+# ==========================================
+node_modules/
+jmeter.log
+*.jtl
+ReportsDashboard/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# ==========================================
+# CẤU HÌNH CHO BACKEND (SPRING BOOT)
+# ==========================================
+HELP.md
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+**/.apt_generated
+**/.classpath
+**/.factorypath
+**/.project
+**/.settings
+**/.springBeans
+**/.sts4-cache
+
+### IntelliJ IDEA ###
+**/.idea
+**/*.iws
+**/*.iml
+**/*.ipr
+
+### NetBeans ###
+**/nbproject/private/
+**/nbbuild/
+**/dist/
+**/nbdist/
+**/.nb-gradle/
+**/build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### Bảo mật thông tin cấu hình DB/Token trong Spring Boot ###
+**/src/main/resources/application.properties
